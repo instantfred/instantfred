@@ -1,57 +1,29 @@
-<div align="center">
-    <h2>🚀 About Me</h2>
-    <p>I'm a Software Engineer specializing in Ruby on Rails. I enjoy solving problems, playing videogames, photography and of course coffee ☕️.</p>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Freddy Ramírez — Software Engineer" src="./assets/banner-dark.svg" width="100%" />
+</picture>
 
-- 🔭 I usually work on **Ruby on Rails** & **React** Projects
-- 🌱 I’m currently learning **Python** and **Django**
- 
-<div align="center">
-<h2 align="center" class="section-heading">🌐 Connect with Me</h2>
-<p> To connect with me, you can find my professional profile and contact details on LinkedIn, or explore more about my projects and interests through my github projects. Feel free to reach out for collaborations, opportunities, or just to exchange ideas about the latest in software development and technology. Let's innovate together! </p>
-<div align="center">
-  <a href="https://www.linkedin.com/in/instantfred/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
- 
-<img src="https://komarev.com/ghpvc/?username=instantfred&style=for-the-badge" alt="Profile views" />
-</div>
+<br />
 
-<div align="center">
-<h2 align="center" class="section-heading"> 💻 Github Stats</h2>
-<p>Here's a quick peek into my digital journey stats!</p>
- <table align="center" width="100%" height="100%" >
-    <tr>
-       <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=instantfred&theme=github_dark" alt="Freddy's GitHub Stats"/></td>   
-    </tr>
- </table>
+### About
 
- <table align="center" width="100%" height="100%" >
-    <tr>
-        <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=instantfred&theme=github_dark" alt="Freddy's GitHub Stats"/></td>
-        <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=instantfred&theme=github_dark&utcOffset=10" alt="Freddy's GitHub Stats"/>
-        <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=instantfred&theme=github_dark" alt="Freddy's GitHub Stats"/></td>
-        <td><img style="border: none;" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=instantfred&theme=github_dark" alt="Freddy's GitHub Stats"/></td>
-    </tr>
- </table>
-</div>
+I build web applications with a focus on clean architecture and maintainability. While **Ruby on Rails** is my deepest area of expertise, my recent work has centered around **Node.js, TypeScript, and React**, alongside learning **Python**.
 
+Lately, a big part of my workflow revolves around **agent-assisted development**—starting with clear specifications, constraints, and acceptance criteria so AI coding agents can execute reliably while I focus on system design and review.
 
-<!--
-![Freddy's github stats](https://github-readme-stats.vercel.app/api?username=instantfred)
+Outside of code: specialty coffee ☕, photography, and videogames.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=instantfred)](https://github.com/instantfred/github-readme-stats)
+---
 
-**instantfred/instantfred** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Stack
 
-Here are some ideas to get you started:
+| Focus | Technologies |
+| :--- | :--- |
+| **Current** | ![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6) ![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![React](https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB) |
+| **Deep Background** | ![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-18181B?style=flat-square&logo=rubyonrails&logoColor=CC0000) |
+| **Exploring** | ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB) ![Spec-Driven & AI Agents](https://img.shields.io/badge/Spec--Driven_%26_AI_Agents-18181B?style=flat-square) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-18181B?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/instantfred/)
